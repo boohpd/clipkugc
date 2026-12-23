@@ -95,7 +95,9 @@ h1 { font-family: var(--display); font-weight: 700; font-size: var(--step-3); li
 @media (max-width: 480px) { .hero-facts li + li { border-left: 0; padding-left: 0; } }
 .hero-media { display: flex; justify-content: center; }
 .phone { position: relative; margin: 0; width: min(318px, 86vw); aspect-ratio: 9 / 16; background: #0E1112; border-radius: 30px; padding: 9px; box-shadow: 0 32px 64px -34px rgba(21, 25, 27, 0.5); }
-.phone video { width: 100%; height: 100%; object-fit: cover; border-radius: 22px; }
+.phone video { width: 100%; height: 100%; object-fit: cover; border-radius: 22px; cursor: pointer; }
+.phone .play-toggle { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 68px; height: 68px; padding: 0; margin: 0; border-radius: 50%; border: 1px solid rgba(255,255,255,.6); background: rgba(14, 17, 18, 0.65); color: #fff; font-size: 24px; line-height: 1; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.phone .play-toggle[hidden] { display: none; }
 .tag { position: absolute; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; padding: 0.3rem 0.55rem; border-radius: 4px; background: rgba(14, 17, 18, 0.62); color: #fff; }
 .tag.rec { top: 22px; left: 22px; }
 .tag.rec i { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent-on-dark); animation: blink 1.6s steps(2, jump-none) infinite; }
@@ -121,7 +123,7 @@ h2 { font-family: var(--display); font-weight: 700; font-size: var(--step-2); li
 /* samples */
 .sample-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2vw, 1.75rem); }
 .sample figure { position: relative; margin: 0 0 1rem; aspect-ratio: 9 / 16; border-radius: var(--radius); overflow: hidden; background: #0E1112; border: 1px solid var(--line); }
-.sample video { width: 100%; height: 100%; object-fit: cover; }
+.sample video { width: 100%; height: 100%; object-fit: cover; cursor: pointer; }
 .sample .badge { position: absolute; top: 0.75rem; left: 0.75rem; background: rgba(255, 255, 255, 0.94); color: var(--ink); font-size: 0.72rem; font-weight: 600; padding: 0.25rem 0.5rem; border-radius: 4px; }
 .sample h3 { font-family: var(--display); font-weight: 700; font-size: 1.15rem; margin: 0 0 0.25rem; }
 .sample p { margin: 0; color: var(--muted); font-size: 0.92rem; }
@@ -256,7 +258,8 @@ dl.facts dd { margin: 0; font-size: 0.95rem; }
       </div>
       <div class="hero-media reveal" style="--i:2">
         <figure class="phone">
-          <video src="assets/beauty.mp4" poster="assets/beauty-poster.jpg" autoplay muted loop playsinline preload="metadata" data-aria-ko="AI UGC 샘플 영상: 아침에 세럼을 들어 보이는 여성" data-aria-en="AI UGC sample video: a woman holding a serum bottle in the morning"></video>
+          <video id="hero-video" src="assets/beauty.mp4" poster="assets/beauty-poster.jpg" autoplay muted loop playsinline webkit-playsinline preload="auto" data-aria-ko="AI UGC 샘플 영상: 아침에 세럼을 들어 보이는 여성" data-aria-en="AI UGC sample video: a woman holding a serum bottle in the morning"></video>
+          <button type="button" class="play-toggle" aria-label="샘플 영상 재생" hidden>▶</button>
           <span class="tag rec"><i aria-hidden="true"></i>REC</span>
           <span class="tag take">TAKE 01</span>
           <span class="tag ai"><span class="ko-only">AI 생성 샘플</span><span class="en-only" lang="en">AI-generated sample</span></span>
@@ -274,7 +277,7 @@ dl.facts dd { margin: 0; font-size: 0.95rem; }
       <div class="sample-grid">
         <article class="sample">
           <figure>
-            <video src="assets/beauty.mp4" poster="assets/beauty-poster.jpg" controls muted loop playsinline preload="metadata" data-aria-ko="AI UGC 샘플 영상: 아침에 세럼을 들어 보이는 여성" data-aria-en="AI UGC sample video: a woman holding a serum bottle in the morning"></video>
+            <video src="assets/beauty.mp4" poster="assets/beauty-poster.jpg" controls autoplay muted loop playsinline webkit-playsinline preload="auto" data-aria-ko="AI UGC 샘플 영상: 아침에 세럼을 들어 보이는 여성" data-aria-en="AI UGC sample video: a woman holding a serum bottle in the morning"></video>
             <span class="badge"><span class="ko-only">AI 생성 예시</span><span class="en-only" lang="en">AI-generated sample</span></span>
           </figure>
           <h3><span class="ko-only">뷰티 · 세럼</span><span class="en-only" lang="en">Beauty · serum</span></h3>
@@ -282,7 +285,7 @@ dl.facts dd { margin: 0; font-size: 0.95rem; }
         </article>
         <article class="sample">
           <figure>
-            <video src="assets/food.mp4" poster="assets/food-poster.jpg" controls muted loop playsinline preload="metadata" data-aria-ko="AI UGC 샘플 영상: 젓가락으로 떡볶이를 먹는 여성" data-aria-en="AI UGC sample video: a woman eating tteokbokki with chopsticks"></video>
+            <video src="assets/food.mp4" poster="assets/food-poster.jpg" controls autoplay muted loop playsinline webkit-playsinline preload="auto" data-aria-ko="AI UGC 샘플 영상: 젓가락으로 떡볶이를 먹는 여성" data-aria-en="AI UGC sample video: a woman eating tteokbokki with chopsticks"></video>
             <span class="badge"><span class="ko-only">AI 생성 예시</span><span class="en-only" lang="en">AI-generated sample</span></span>
           </figure>
           <h3><span class="ko-only">식품 · 분식</span><span class="en-only" lang="en">Food · snacks</span></h3>
@@ -290,7 +293,7 @@ dl.facts dd { margin: 0; font-size: 0.95rem; }
         </article>
         <article class="sample">
           <figure>
-            <video src="assets/fashion.mp4" poster="assets/fashion-poster.jpg" controls muted loop playsinline preload="metadata" data-aria-ko="AI UGC 샘플 영상: 거울 앞에서 자켓 차림을 보여주는 남성" data-aria-en="AI UGC sample video: a man showing a bomber jacket in a mirror"></video>
+            <video src="assets/fashion.mp4" poster="assets/fashion-poster.jpg" controls autoplay muted loop playsinline webkit-playsinline preload="auto" data-aria-ko="AI UGC 샘플 영상: 거울 앞에서 자켓 차림을 보여주는 남성" data-aria-en="AI UGC sample video: a man showing a bomber jacket in a mirror"></video>
             <span class="badge"><span class="ko-only">AI 생성 예시</span><span class="en-only" lang="en">AI-generated sample</span></span>
           </figure>
           <h3><span class="ko-only">패션 · 아우터</span><span class="en-only" lang="en">Fashion · outerwear</span></h3>
@@ -298,6 +301,7 @@ dl.facts dd { margin: 0; font-size: 0.95rem; }
         </article>
       </div>
       <p class="note"><span class="ko-only">샘플 3편은 모두 AI로 생성한 예시이며 실제 모델이나 실제 제품이 아닙니다. 영상 길이와 구성은 브랜드에 맞게 바꿉니다.</span><span class="en-only" lang="en">All three samples are AI-generated examples — not real models or real products. Length and structure are adapted to your brand.</span></p>
+      <p class="note"><span class="ko-only">영상이 바로 재생되지 않으면 파일을 직접 열어 보세요: </span><span class="en-only" lang="en">If a video does not start, open the file directly: </span><a href="assets/beauty.mp4" target="_blank" rel="noopener">뷰티 · Beauty</a> · <a href="assets/food.mp4" target="_blank" rel="noopener">식품 · Food</a> · <a href="assets/fashion.mp4" target="_blank" rel="noopener">패션 · Fashion</a></p>
     </div>
   </section>
 
@@ -444,7 +448,7 @@ dl.facts dd { margin: 0; font-size: 0.95rem; }
         </div>
         <p class="small"><span class="ko-only">보통 영업일 기준 하루 안에 답장드립니다.</span><span class="en-only" lang="en">We usually reply within one business day.</span></p>
       </div>
-      <form id="inquiry" action="mailto:boohpd@gmail.com" method="post" enctype="text/plain" novalidate>
+      <form id="inquiry" action="#contact" method="get" novalidate>
         <div class="row2">
           <div class="field">
             <label for="f-company"><span class="ko-only">회사·브랜드명 *</span><span class="en-only" lang="en">Company or brand *</span></label>
@@ -614,6 +618,19 @@ dl.facts dd { margin: 0; font-size: 0.95rem; }
   if (heroVideo && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     heroVideo.pause();
     heroVideo.removeAttribute('autoplay');
+  }
+
+  // hero video: tap to play / play button when autoplay is blocked
+  if (heroVideo) {
+    var heroPlayBtn = document.querySelector('.phone .play-toggle');
+    var syncHeroPlay = function () { if (heroPlayBtn) heroPlayBtn.hidden = !heroVideo.paused; };
+    heroVideo.addEventListener('click', function () { if (heroVideo.paused) heroVideo.play(); else heroVideo.pause(); });
+    heroVideo.addEventListener('play', syncHeroPlay);
+    heroVideo.addEventListener('pause', syncHeroPlay);
+    if (heroPlayBtn) heroPlayBtn.addEventListener('click', function () { heroVideo.play(); });
+    heroVideo.play().then(syncHeroPlay, syncHeroPlay);
+    syncHeroPlay();
+    setTimeout(syncHeroPlay, 700);
   }
 
   // package buttons pre-select the form's package
