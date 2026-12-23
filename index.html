@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>클립케이 UGC — AI UGC 광고 | 제품 사진으로 만드는 9:16 숏폼 광고</title>
+<meta name="description" content="제품 사진과 간단한 정보로 AI가 만드는 9:16 세로형 UGC 광고. 기획·대본·제작·편집까지 맡아 영업일 4~10일 안에 납품합니다. 첫 샘플 1편 무료. 영화·드라마 제작사 클립케이.">
+<meta property="og:title" content="클립케이 UGC — AI UGC 광고">
+<meta property="og:description" content="제품 사진만으로 사람이 말하는 세로형 광고를 만듭니다. 첫 샘플 1편 무료, 패키지 5편부터.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://boohpd.github.io/clipkugc/">
+<meta property="og:image" content="https://boohpd.github.io/clipkugc/assets/beauty-poster.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2315191B'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23D93A26'/%3E%3C/svg%3E">
+<link rel="alternate" hreflang="ko" href="https://boohpd.github.io/clipkugc/">
+<link rel="alternate" hreflang="en" href="https://boohpd.github.io/clipkugc/?lang=en">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@600;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ground: #F1F2EE;
+  --surface: #FFFFFF;
+  --ink: #15191B;
+  --ink-2: #272D30;
+  --muted: #59615D;
+  --line: #D5D9D2;
+  --line-strong: #87928C;
+  --accent: #C9351F;
+  --accent-hover: #B12C18;
+  --accent-on-dark: #F0725E;
+  --display: "Hahmlet", "Noto Serif KR", serif;
+  --body: "IBM Plex Sans KR", "Noto Sans KR", sans-serif;
+  --step-0: clamp(1rem, 0.95rem + 0.3vw, 1.075rem);
+  --step-1: clamp(1.1rem, 1.03rem + 0.45vw, 1.32rem);
+  --step-2: clamp(1.65rem, 1.3rem + 1.7vw, 2.5rem);
+  --step-3: clamp(2.3rem, 1.5rem + 4.2vw, 4.3rem);
+  --section-y: clamp(4rem, 2.6rem + 5.5vw, 7.25rem);
+  --radius: 6px;
+  --wrap: 1160px;
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: var(--step-0);
+  line-height: 1.65;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  -webkit-font-smoothing: antialiased;
+}
+img, video { display: block; max-width: 100%; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.skip { position: absolute; left: -9999px; top: 0; background: var(--ink); color: #fff; padding: 0.6rem 1rem; z-index: 100; }
+.skip:focus { left: 1rem; top: 1rem; }
+.wrap { width: min(var(--wrap), calc(100% - 2 * var(--gutter))); margin-inline: auto; }
+.en-only { display: none; }
+body[data-lang="en"] .ko-only { display: none; }
+body[data-lang="en"] .en-only { display: revert; }
+
+/* header */
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(241, 242, 238, 0.92); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.header-in { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
+.brand { display: inline-flex; align-items: center; gap: 0.55rem; text-decoration: none; font-weight: 700; letter-spacing: 0.03em; font-size: 1rem; }
+.brand .dot { width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--accent); flex: none; }
+.nav { display: flex; gap: 1.5rem; font-size: 0.92rem; color: var(--muted); }
+.nav a { text-decoration: none; padding: 0.5rem 0; }
+.nav a:hover { color: var(--ink); }
+.lang { display: flex; border: 1px solid var(--line); border-radius: 999px; padding: 2px; background: var(--surface); }
+.lang button { border: 0; background: transparent; font: inherit; font-size: 0.82rem; font-weight: 600; padding: 0.3rem 0.75rem; border-radius: 999px; color: var(--muted); cursor: pointer; min-height: 40px; }
+.lang button[aria-pressed="true"] { background: var(--ink); color: var(--ground); }
+@media (max-width: 780px) { .nav { display: none; } }
+
+/* hero */
+.hero { padding: clamp(2.5rem, 1.5rem + 4.5vw, 5.5rem) 0 clamp(3rem, 2rem + 4vw, 5.5rem); }
+.hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: clamp(2rem, 4vw, 4.5rem); align-items: center; }
+.kicker { display: flex; align-items: center; gap: 0.55rem; margin: 0 0 1.25rem; font-size: 0.92rem; color: var(--muted); font-weight: 500; }
+.kicker::before { content: ""; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent); flex: none; }
+h1 { font-family: var(--display); font-weight: 700; font-size: var(--step-3); line-height: 1.32; letter-spacing: -0.02em; margin: 0 0 1.4rem; text-wrap: balance; }
+.lede { margin: 0 0 1.9rem; max-width: 44ch; color: var(--ink-2); font-size: var(--step-1); line-height: 1.62; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 2.3rem; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0.75rem 1.4rem; border-radius: var(--radius); text-decoration: none; font-weight: 600; font-size: 0.98rem; border: 1px solid transparent; cursor: pointer; font-family: inherit; line-height: 1.3; }
+.btn.primary { background: var(--accent); color: #fff; }
+.btn.primary:hover { background: var(--accent-hover); }
+.btn.ghost { border-color: var(--ink); color: var(--ink); background: transparent; }
+.btn.ghost:hover { background: var(--ink); color: var(--ground); }
+.hero-facts { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; margin: 0; padding: 0; font-size: 0.9rem; color: var(--muted); }
+.hero-facts li + li { padding-left: 1.4rem; border-left: 1px solid var(--line); }
+@media (max-width: 480px) { .hero-facts li + li { border-left: 0; padding-left: 0; } }
+.hero-media { display: flex; justify-content: center; }
+.phone { position: relative; margin: 0; width: min(318px, 86vw); aspect-ratio: 9 / 16; background: #0E1112; border-radius: 30px; padding: 9px; box-shadow: 0 32px 64px -34px rgba(21, 25, 27, 0.5); }
+.phone video { width: 100%; height: 100%; object-fit: cover; border-radius: 22px; }
+.tag { position: absolute; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.06em; padding: 0.3rem 0.55rem; border-radius: 4px; background: rgba(14, 17, 18, 0.62); color: #fff; }
+.tag.rec { top: 22px; left: 22px; }
+.tag.rec i { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--accent-on-dark); animation: blink 1.6s steps(2, jump-none) infinite; }
+.tag.take { top: 22px; right: 22px; letter-spacing: 0.09em; }
+.tag.ai { bottom: 24px; left: 22px; letter-spacing: 0; font-weight: 500; }
+@keyframes blink { 50% { opacity: 0.25; } }
+@media (max-width: 860px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-media { order: -1; }
+  .phone { width: min(270px, 72vw); }
+}
+.reveal { animation: reveal 0.9s var(--ease-out) backwards; animation-delay: calc(var(--i, 0) * 90ms); }
+@keyframes reveal { from { opacity: 0; transform: translateY(18px); } }
+@media (prefers-reduced-motion: reduce) { .reveal { animation: none; } }
+
+/* sections */
+.section { padding: var(--section-y) 0; }
+.section-alt { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.sec-head { max-width: 62ch; margin-bottom: clamp(2rem, 1.5rem + 2vw, 3.2rem); }
+h2 { font-family: var(--display); font-weight: 700; font-size: var(--step-2); line-height: 1.36; letter-spacing: -0.015em; margin: 0 0 0.8rem; text-wrap: balance; }
+.sec-head p { margin: 0; color: var(--muted); }
+
+/* samples */
+.sample-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2vw, 1.75rem); }
+.sample figure { position: relative; margin: 0 0 1rem; aspect-ratio: 9 / 16; border-radius: var(--radius); overflow: hidden; background: #0E1112; border: 1px solid var(--line); }
+.sample video { width: 100%; height: 100%; object-fit: cover; }
+.sample .badge { position: absolute; top: 0.75rem; left: 0.75rem; background: rgba(255, 255, 255, 0.94); color: var(--ink); font-size: 0.72rem; font-weight: 600; padding: 0.25rem 0.5rem; border-radius: 4px; }
+.sample h3 { font-family: var(--display); font-weight: 700; font-size: 1.15rem; margin: 0 0 0.25rem; }
+.sample p { margin: 0; color: var(--muted); font-size: 0.92rem; }
+.note { margin: clamp(1.5rem, 2vw, 2rem) 0 0; color: var(--muted); font-size: 0.88rem; max-width: 70ch; }
+@media (max-width: 800px) { .sample-grid { grid-template-columns: 1fr; max-width: 320px; } }
+
+/* packages */
+.tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2vw, 1.5rem); align-items: stretch; }
+.tier { position: relative; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(1.25rem, 2vw, 1.75rem); background: var(--ground); }
+.tier.recommend { border: 1.5px solid var(--accent); background: #fff; }
+.rec-flag { position: absolute; top: -12px; left: 1.5rem; background: var(--accent); color: #fff; font-size: 0.72rem; font-weight: 700; padding: 0.15rem 0.55rem; border-radius: 3px; }
+.tier h3 { font-family: var(--display); font-size: 1.35rem; margin: 0 0 0.2rem; line-height: 1.3; }
+.tier .desc { color: var(--muted); font-size: 0.9rem; margin: 0 0 1.2rem; }
+.tier .price { font-family: var(--display); font-weight: 700; font-size: 1.85rem; margin: 0; line-height: 1.2; }
+.tier .sub { color: var(--muted); font-size: 0.88rem; margin: 0.2rem 0 1.2rem; }
+.tier ul { list-style: none; margin: 0 0 1.5rem; padding: 0; font-size: 0.92rem; }
+.tier li { padding: 0.55rem 0; border-top: 1px solid var(--line); }
+.tier li:last-child { border-bottom: 1px solid var(--line); }
+.tier .btn { margin-top: auto; width: 100%; }
+@media (max-width: 900px) { .tiers { grid-template-columns: 1fr; max-width: 460px; } .tier.recommend { order: -1; } }
+
+/* process */
+.process { background: var(--ink); color: #EDF0EB; }
+.process h2 { color: #F5F6F2; }
+.process .sec-head p { color: #A9B2AC; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(1.25rem, 2.5vw, 2rem); }
+.steps li { border-top: 1px solid #3A433F; padding-top: 1.25rem; }
+.step-no { display: block; font-family: var(--display); font-size: 1rem; color: var(--accent-on-dark); letter-spacing: 0.04em; margin-bottom: 0.7rem; }
+.steps h3 { font-family: var(--display); font-size: 1.2rem; margin: 0 0 0.5rem; line-height: 1.35; }
+.steps p { margin: 0; color: #B8C1BC; font-size: 0.93rem; }
+@media (max-width: 860px) { .steps { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 540px) { .steps { grid-template-columns: 1fr; } }
+
+/* faq */
+.faq-wrap { max-width: 820px; }
+.faq-list details { border-top: 1px solid var(--line); }
+.faq-list details:last-child { border-bottom: 1px solid var(--line); }
+.faq-list summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.15rem 0; font-weight: 600; font-size: 1.02rem; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: "+"; font-family: var(--body); font-size: 1.35rem; font-weight: 400; color: var(--muted); line-height: 1; flex: none; }
+.faq-list details[open] summary::after { content: "–"; }
+.faq-list details p { margin: 0 0 1.3rem; color: var(--ink-2); max-width: 68ch; }
+
+/* contact */
+.contact-grid { display: grid; grid-template-columns: 0.85fr 1.15fr; gap: clamp(2rem, 4vw, 4rem); }
+.mail-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin: 1.2rem 0 0.6rem; }
+.mail-row a { font-weight: 600; font-size: 1.08rem; }
+.copy-btn { border: 1px solid var(--line-strong); background: transparent; font: inherit; font-size: 0.82rem; font-weight: 600; padding: 0.4rem 0.7rem; border-radius: var(--radius); cursor: pointer; min-height: 40px; color: var(--ink); }
+.copy-btn:hover { background: var(--ink); color: var(--ground); border-color: var(--ink); }
+.small { font-size: 0.88rem; color: var(--muted); margin: 0.5rem 0 0; }
+form { display: grid; gap: 1rem; }
+.field { display: flex; flex-direction: column; gap: 0.4rem; }
+.field label { font-size: 0.88rem; font-weight: 600; }
+.field input, .field select, .field textarea { font: inherit; font-size: 0.98rem; padding: 0.68rem 0.85rem; border: 1px solid var(--line-strong); border-radius: var(--radius); background: #fff; width: 100%; min-height: 46px; color: var(--ink); }
+.field textarea { min-height: 122px; resize: vertical; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 600px) { .row2 { grid-template-columns: 1fr; } }
+.check { display: flex; gap: 0.6rem; align-items: flex-start; font-size: 0.88rem; color: var(--ink-2); }
+.check input { width: 20px; height: 20px; margin-top: 0.15rem; accent-color: var(--accent); flex: none; }
+.check a { color: var(--ink); }
+.form-error { color: #A42513; font-weight: 600; font-size: 0.9rem; margin: 0.2rem 0 0; }
+[aria-invalid="true"] { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+.done { border: 1px solid var(--line); background: #fff; border-radius: var(--radius); padding: 1rem; font-size: 0.9rem; }
+.done p { margin: 0 0 0.5rem; }
+.done textarea { font: inherit; font-size: 0.82rem; min-height: 150px; margin: 0.6rem 0; background: var(--ground); border: 1px solid var(--line); padding: 0.6rem; border-radius: var(--radius); width: 100%; }
+@media (max-width: 900px) { .contact-grid { grid-template-columns: 1fr; } }
+
+/* about */
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 4vw, 4rem); }
+.about-grid p { margin: 0 0 1rem; color: var(--ink-2); }
+dl.facts { margin: 0; display: grid; gap: 0; }
+dl.facts div { display: grid; grid-template-columns: 8.5rem 1fr; gap: 1rem; border-top: 1px solid var(--line); padding: 0.8rem 0; }
+dl.facts div:last-child { border-bottom: 1px solid var(--line); }
+dl.facts dt { margin: 0; color: var(--muted); font-size: 0.88rem; }
+dl.facts dd { margin: 0; font-size: 0.95rem; }
+@media (max-width: 860px) { .about-grid { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { dl.facts div { grid-template-columns: 1fr; gap: 0.2rem; } }
+
+/* privacy */
+.privacy { border-top: 1px solid var(--line); padding: clamp(3rem, 2rem + 3vw, 4.5rem) 0; }
+.privacy-inner { max-width: 820px; }
+.privacy h2 { font-size: var(--step-1); margin-bottom: 0.4rem; }
+.priv-updated { color: var(--muted); font-size: 0.88rem; margin: 0 0 2rem; }
+.privacy h3 { font-size: 0.98rem; margin: 1.5rem 0 0.35rem; }
+.privacy p { margin: 0; color: var(--ink-2); font-size: 0.92rem; }
+
+/* footer */
+.site-footer { border-top: 1px solid var(--line); padding: 2.5rem 0 3rem; font-size: 0.86rem; color: var(--muted); }
+.footer-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.5rem; }
+.footer-links { display: flex; gap: 1.25rem; flex-wrap: wrap; }
+.footer-links a { text-decoration: none; }
+.footer-links a:hover { text-decoration: underline; color: var(--ink); }
+.site-footer p { margin: 0.25rem 0; }
+</style>
+</head>
+<body data-lang="ko">
+<a class="skip" href="#main"><span class="ko-only">본문으로 건너뛰기</span><span class="en-only" lang="en">Skip to content</span></a>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" data-aria-ko="클립케이 UGC 홈" data-aria-en="CLIPK UGC home"><span class="dot" aria-hidden="true"></span><span>CLIPK UGC</span></a>
+    <nav class="nav" data-aria-ko="주 메뉴" data-aria-en="Main menu">
+      <a href="#samples"><span class="ko-only">샘플</span><span class="en-only" lang="en">Samples</span></a>
+      <a href="#packages"><span class="ko-only">패키지</span><span class="en-only" lang="en">Packages</span></a>
+      <a href="#process"><span class="ko-only">진행 과정</span><span class="en-only" lang="en">Process</span></a>
+      <a href="#faq"><span class="ko-only">자주 묻는 질문</span><span class="en-only" lang="en">FAQ</span></a>
+      <a href="#contact"><span class="ko-only">문의</span><span class="en-only" lang="en">Contact</span></a>
+    </nav>
+    <div class="lang" role="group" data-aria-ko="언어 선택" data-aria-en="Language">
+      <button type="button" data-set-lang="ko" aria-pressed="true">KO</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker reveal" style="--i:0"><span class="ko-only">클립케이의 AI UGC 광고 사업부, 서울 구로</span><span class="en-only" lang="en">CLIPK’s AI UGC advertising arm, Guro, Seoul</span></p>
+        <h1 class="reveal" style="--i:1"><span class="ko-only">제품 사진만으로,<br>사람이 말하는 세로형 광고.</span><span class="en-only" lang="en">Vertical ads that sound<br>like a real person.</span></h1>
+        <p class="lede reveal" style="--i:2"><span class="ko-only">AI UGC 광고는 실제 고객이 제품을 쓰고 이야기하는 것처럼 보이는 9:16 숏폼 영상입니다. 제품 사진과 간단한 정보만 주시면 기획·대본·제작·편집까지 맡아 패키지에 따라 영업일 기준 4~10일 안에 납품합니다. 첫 샘플 1편은 무료입니다.</span><span class="en-only" lang="en">AI UGC ads are 9:16 short videos that look like a real customer using and talking about your product. Send product photos and a few details — we handle planning, script, production and editing, and deliver in 4–10 business days depending on the package. The first sample is free.</span></p>
+        <div class="cta-row reveal" style="--i:3">
+          <a class="btn primary" href="#contact"><span class="ko-only">무료 샘플 신청</span><span class="en-only" lang="en">Get a free sample</span></a>
+          <a class="btn ghost" href="#packages"><span class="ko-only">패키지·가격 보기</span><span class="en-only" lang="en">See packages</span></a>
+        </div>
+        <ul class="hero-facts reveal" style="--i:4">
+          <li><span class="ko-only">9:16 세로 · 15~30초</span><span class="en-only" lang="en">9:16 vertical · 15–30 s</span></li>
+          <li><span class="ko-only">첫 샘플 1편 무료</span><span class="en-only" lang="en">First sample free</span></li>
+          <li><span class="ko-only">제작사 클립케이</span><span class="en-only" lang="en">By production house CLIPK</span></li>
+        </ul>
+      </div>
+      <div class="hero-media reveal" style="--i:2">
+        <figure class="phone">
+          <video src="assets/beauty.mp4" poster="assets/beauty-poster.jpg" autoplay muted loop playsinline preload="metadata" data-aria-ko="AI UGC 샘플 영상: 아침에 세럼을 들어 보이는 여성" data-aria-en="AI UGC sample video: a woman holding a serum bottle in the morning"></video>
+          <span class="tag rec"><i aria-hidden="true"></i>REC</span>
+          <span class="tag take">TAKE 01</span>
+          <span class="tag ai"><span class="ko-only">AI 생성 샘플</span><span class="en-only" lang="en">AI-generated sample</span></span>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="samples">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="ko-only">샘플 3편</span><span class="en-only" lang="en">Three samples</span></h2>
+        <p><span class="ko-only">실제 납품 영상과 같은 9:16 규격으로 만든 AI 생성 예시입니다. 브랜드 제품 사진과 정보를 주시면 같은 방식으로 새로 만듭니다.</span><span class="en-only" lang="en">AI-generated examples in the same 9:16 format as our deliverables. Send your product photos and details, and we make new ones in this style.</span></p>
+      </div>
+      <div class="sample-grid">
+        <article class="sample">
+          <figure>
+            <video src="assets/beauty.mp4" poster="assets/beauty-poster.jpg" controls muted loop playsinline preload="metadata" data-aria-ko="AI UGC 샘플 영상: 아침에 세럼을 들어 보이는 여성" data-aria-en="AI UGC sample video: a woman holding a serum bottle in the morning"></video>
+            <span class="badge"><span class="ko-only">AI 생성 예시</span><span class="en-only" lang="en">AI-generated sample</span></span>
+          </figure>
+          <h3><span class="ko-only">뷰티 · 세럼</span><span class="en-only" lang="en">Beauty · serum</span></h3>
+          <p><span class="ko-only">아침 세안 뒤 세럼을 소개하는 15초 구성</span><span class="en-only" lang="en">A 15-second morning routine with a serum</span></p>
+        </article>
+        <article class="sample">
+          <figure>
+            <video src="assets/food.mp4" poster="assets/food-poster.jpg" controls muted loop playsinline preload="metadata" data-aria-ko="AI UGC 샘플 영상: 젓가락으로 떡볶이를 먹는 여성" data-aria-en="AI UGC sample video: a woman eating tteokbokki with chopsticks"></video>
+            <span class="badge"><span class="ko-only">AI 생성 예시</span><span class="en-only" lang="en">AI-generated sample</span></span>
+          </figure>
+          <h3><span class="ko-only">식품 · 분식</span><span class="en-only" lang="en">Food · snacks</span></h3>
+          <p><span class="ko-only">한 입 먹는 장면으로 시작하는 15초 구성</span><span class="en-only" lang="en">A 15-second clip opening on a first bite</span></p>
+        </article>
+        <article class="sample">
+          <figure>
+            <video src="assets/fashion.mp4" poster="assets/fashion-poster.jpg" controls muted loop playsinline preload="metadata" data-aria-ko="AI UGC 샘플 영상: 거울 앞에서 자켓 차림을 보여주는 남성" data-aria-en="AI UGC sample video: a man showing a bomber jacket in a mirror"></video>
+            <span class="badge"><span class="ko-only">AI 생성 예시</span><span class="en-only" lang="en">AI-generated sample</span></span>
+          </figure>
+          <h3><span class="ko-only">패션 · 아우터</span><span class="en-only" lang="en">Fashion · outerwear</span></h3>
+          <p><span class="ko-only">거울 앞에서 착장을 보여주는 15초 구성</span><span class="en-only" lang="en">A 15-second mirror try-on of a jacket</span></p>
+        </article>
+      </div>
+      <p class="note"><span class="ko-only">샘플 3편은 모두 AI로 생성한 예시이며 실제 모델이나 실제 제품이 아닙니다. 영상 길이와 구성은 브랜드에 맞게 바꿉니다.</span><span class="en-only" lang="en">All three samples are AI-generated examples — not real models or real products. Length and structure are adapted to your brand.</span></p>
+    </div>
+  </section>
+
+  <section class="section" id="packages">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="ko-only">패키지와 가격</span><span class="en-only" lang="en">Packages and pricing</span></h2>
+        <p><span class="ko-only">모든 패키지에 기획·대본·AI 제작·편집·자막이 포함됩니다. 가격은 모두 부가세 별도입니다.</span><span class="en-only" lang="en">Every package includes planning, script, AI production, editing and captions. All prices exclude VAT.</span></p>
+      </div>
+      <div class="tiers">
+        <article class="tier">
+          <h3><span class="ko-only">스타터</span><span class="en-only" lang="en">Starter</span></h3>
+          <p class="desc"><span class="ko-only">처음 테스트할 때</span><span class="en-only" lang="en">For a first test</span></p>
+          <p class="price"><span class="ko-only">590,000원</span><span class="en-only" lang="en">₩590,000</span></p>
+          <p class="sub"><span class="ko-only">5편 · 편당 118,000원</span><span class="en-only" lang="en">5 videos · ₩118,000 each</span></p>
+          <ul>
+            <li><span class="ko-only">콘셉트 1개, 대본 1개</span><span class="en-only" lang="en">1 concept, 1 script</span></li>
+            <li><span class="ko-only">9:16 MP4 (자막본·무자막본)</span><span class="en-only" lang="en">9:16 MP4, with and without captions</span></li>
+            <li><span class="ko-only">수정 1회</span><span class="en-only" lang="en">1 revision round</span></li>
+            <li><span class="ko-only">납기 영업일 4일</span><span class="en-only" lang="en">4 business days</span></li>
+          </ul>
+          <a class="btn ghost" href="#contact" data-plan="starter"><span class="ko-only">이 패키지로 문의</span><span class="en-only" lang="en">Ask about this package</span></a>
+        </article>
+        <article class="tier recommend">
+          <span class="rec-flag"><span class="ko-only">추천</span><span class="en-only" lang="en">Recommended</span></span>
+          <h3><span class="ko-only">스탠다드</span><span class="en-only" lang="en">Standard</span></h3>
+          <p class="desc"><span class="ko-only">여러 콘셉트로 반응을 볼 때</span><span class="en-only" lang="en">When you want to test several concepts</span></p>
+          <p class="price"><span class="ko-only">1,090,000원</span><span class="en-only" lang="en">₩1,090,000</span></p>
+          <p class="sub"><span class="ko-only">10편 · 편당 109,000원</span><span class="en-only" lang="en">10 videos · ₩109,000 each</span></p>
+          <ul>
+            <li><span class="ko-only">콘셉트 3개, 대본 3개</span><span class="en-only" lang="en">3 concepts, 3 scripts</span></li>
+            <li><span class="ko-only">9:16 MP4 + 썸네일 3장</span><span class="en-only" lang="en">9:16 MP4 + 3 thumbnails</span></li>
+            <li><span class="ko-only">수정 2회</span><span class="en-only" lang="en">2 revision rounds</span></li>
+            <li><span class="ko-only">납기 영업일 7일</span><span class="en-only" lang="en">7 business days</span></li>
+          </ul>
+          <a class="btn primary" href="#contact" data-plan="standard"><span class="ko-only">이 패키지로 문의</span><span class="en-only" lang="en">Ask about this package</span></a>
+        </article>
+        <article class="tier">
+          <h3><span class="ko-only">스케일</span><span class="en-only" lang="en">Scale</span></h3>
+          <p class="desc"><span class="ko-only">매달 꾸준히 운영할 때</span><span class="en-only" lang="en">For a steady monthly run</span></p>
+          <p class="price"><span class="ko-only">2,490,000원</span><span class="en-only" lang="en">₩2,490,000</span></p>
+          <p class="sub"><span class="ko-only">25편 · 편당 99,600원</span><span class="en-only" lang="en">25 videos · ₩99,600 each</span></p>
+          <ul>
+            <li><span class="ko-only">콘셉트 5개, 대본 5개</span><span class="en-only" lang="en">5 concepts, 5 scripts</span></li>
+            <li><span class="ko-only">9:16 MP4 + 썸네일 5장</span><span class="en-only" lang="en">9:16 MP4 + 5 thumbnails</span></li>
+            <li><span class="ko-only">수정 2회</span><span class="en-only" lang="en">2 revision rounds</span></li>
+            <li><span class="ko-only">월 콘셉트 미팅 1회</span><span class="en-only" lang="en">One monthly concept check-in</span></li>
+            <li><span class="ko-only">납기 영업일 10일</span><span class="en-only" lang="en">10 business days</span></li>
+          </ul>
+          <a class="btn ghost" href="#contact" data-plan="scale"><span class="ko-only">이 패키지로 문의</span><span class="en-only" lang="en">Ask about this package</span></a>
+        </article>
+      </div>
+      <p class="note"><span class="ko-only">편수나 언어가 다르면 문의해 주세요. 맞춰서 견적을 드립니다.</span><span class="en-only" lang="en">Need a different volume or another language? Ask us and we’ll quote it.</span></p>
+    </div>
+  </section>
+
+  <section class="section process" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="ko-only">진행 순서</span><span class="en-only" lang="en">How it works</span></h2>
+        <p><span class="ko-only">문의부터 납품까지 네 단계입니다. 먼저 무료 샘플로 결과물을 보고 결정하시면 됩니다.</span><span class="en-only" lang="en">Four steps from enquiry to delivery. Decide after you see a free sample.</span></p>
+      </div>
+      <ol class="steps">
+        <li>
+          <span class="step-no">01</span>
+          <h3><span class="ko-only">문의</span><span class="en-only" lang="en">Enquiry</span></h3>
+          <p><span class="ko-only">폼이나 메일로 제품과 목표를 보내주시면 보통 하루 안에 답장드립니다.</span><span class="en-only" lang="en">Send your product and goal through the form or by email. We usually reply within one business day.</span></p>
+        </li>
+        <li>
+          <span class="step-no">02</span>
+          <h3><span class="ko-only">무료 샘플 1편</span><span class="en-only" lang="en">Free sample</span></h3>
+          <p><span class="ko-only">제품 사진과 핵심 정보로 1편을 먼저 만들어 보내드립니다. 영업일 기준 3~4일 걸립니다.</span><span class="en-only" lang="en">We make one video first from your product photos and key details — about 3–4 business days.</span></p>
+        </li>
+        <li>
+          <span class="step-no">03</span>
+          <h3><span class="ko-only">패키지·대본 확정</span><span class="en-only" lang="en">Package and script</span></h3>
+          <p><span class="ko-only">샘플이 마음에 드시면 편수와 콘셉트를 정하고, 대본을 확인받은 뒤 제작을 시작합니다.</span><span class="en-only" lang="en">If you like it, choose the volume and concepts. Production starts after you approve the script.</span></p>
+        </li>
+        <li>
+          <span class="step-no">04</span>
+          <h3><span class="ko-only">제작·납품</span><span class="en-only" lang="en">Production and delivery</span></h3>
+          <p><span class="ko-only">9:16 MP4 파일을 자막본·무자막본으로 보내드립니다. 정해진 횟수 안에서 수정을 반영합니다.</span><span class="en-only" lang="en">You get 9:16 MP4 files with and without captions, with the included revision rounds.</span></p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="faq-wrap">
+      <div class="sec-head">
+        <h2><span class="ko-only">자주 묻는 질문</span><span class="en-only" lang="en">Frequently asked questions</span></h2>
+      </div>
+      <div class="faq-list">
+        <details>
+          <summary><span class="ko-only">가격은 얼마인가요?</span><span class="en-only" lang="en">How much does it cost?</span></summary>
+          <p><span class="ko-only">패키지는 5편 59만 원, 10편 109만 원, 25편 249만 원(모두 부가세 별도)입니다. 편수가 많을수록 편당 가격이 내려갑니다. 편수나 언어가 다르면 문의해 주세요 — 견적을 드립니다.</span><span class="en-only" lang="en">₩590,000 for 5 videos, ₩1,090,000 for 10 and ₩2,490,000 for 25 (VAT excluded). The per-video price drops with volume. For other volumes or languages, ask for a quote.</span></p>
+        </details>
+        <details>
+          <summary><span class="ko-only">AI로 만든 영상이라는 표기를 해야 하나요?</span><span class="en-only" lang="en">Do AI videos need a label?</span></summary>
+          <p><span class="ko-only">네. 주요 플랫폼(메타·틱톡·유튜브)은 AI로 만든 광고에 AI 생성 사실을 표기하도록 안내하고 있습니다. 영상 안 표기, 캡션, 또는 설명란 중 브랜드가 원하는 방식으로 표기하고, 각 플랫폼의 규정은 게시 전에 함께 확인합니다.</span><span class="en-only" lang="en">Yes. The major platforms (Meta, TikTok, YouTube) ask advertisers to disclose AI-generated content. We add the label where you prefer — in the video, the caption or the description — and check each platform's current rule with you before publishing.</span></p>
+        </details>
+        <details>
+          <summary><span class="ko-only">수정은 몇 번까지 되나요?</span><span class="en-only" lang="en">How many revisions are included?</span></summary>
+          <p><span class="ko-only">패키지 기준으로 스타터 1회, 스탠다드·스케일 2회입니다. 대본 단계의 수정과 완성 후 수정을 합해 셉니다. 추가 수정은 편당 별도 요금으로 진행합니다.</span><span class="en-only" lang="en">Starter includes 1 round and Standard and Scale include 2. Script changes and changes after delivery count together. Extra revisions are quoted per video.</span></p>
+        </details>
+        <details>
+          <summary><span class="ko-only">납기는 얼마나 걸리나요?</span><span class="en-only" lang="en">How long does delivery take?</span></summary>
+          <p><span class="ko-only">대본을 확정한 뒤 스타터 4영업일, 스탠다드 7영업일, 스케일 10영업일입니다. 주말·공휴일은 포함하지 않습니다. 무료 샘플은 보통 3~4영업일 걸립니다.</span><span class="en-only" lang="en">After the script is approved: 4 business days for Starter, 7 for Standard, 10 for Scale (weekends and public holidays excluded). The free sample usually takes 3–4 business days.</span></p>
+        </details>
+        <details>
+          <summary><span class="ko-only">환불은 어떻게 되나요?</span><span class="en-only" lang="en">What is the refund policy?</span></summary>
+          <p><span class="ko-only">제작 착수 전에는 전액 환불합니다. 착수 후에는 이미 납품한 편수를 기준으로 정산하고 남은 금액을 환불합니다. 대본을 승인하시면 제작이 시작된 것으로 봅니다.</span><span class="en-only" lang="en">Full refund before production starts. After it starts, we settle for the videos already delivered and refund the rest. Approving the script counts as the start of production.</span></p>
+        </details>
+        <details>
+          <summary><span class="ko-only">무료 샘플은 정말 무료인가요?</span><span class="en-only" lang="en">Is the free sample really free?</span></summary>
+          <p><span class="ko-only">네. 제품 사진과 간단한 정보만 주시면 1편을 만들어 보내드립니다. 브랜드당 1편까지이며, 마음에 드실 때만 패키지로 진행하시면 됩니다.</span><span class="en-only" lang="en">Yes. Send product photos and a few details and we make one video for you — one per brand, with no obligation to continue.</span></p>
+        </details>
+        <details>
+          <summary><span class="ko-only">어떤 언어로 만들 수 있나요?</span><span class="en-only" lang="en">Which languages are supported?</span></summary>
+          <p><span class="ko-only">한국어·영어·중국어(간체·번체) 자막과 음성으로 만듭니다. 다른 언어가 필요하면 문의해 주세요.</span><span class="en-only" lang="en">Korean, English and Chinese (Simplified and Traditional) captions and voice. Ask us about other languages.</span></p>
+        </details>
+        <details>
+          <summary><span class="ko-only">납품받은 영상은 어디에 쓸 수 있나요?</span><span class="en-only" lang="en">Where can I use the delivered videos?</span></summary>
+          <p><span class="ko-only">납품한 영상은 브랜드가 광고, 상세페이지, SNS에 자유롭게 사용할 수 있습니다.</span><span class="en-only" lang="en">Delivered videos are yours to use in ads, product pages and social channels.</span></p>
+        </details>
+        <details>
+          <summary><span class="ko-only">세금계산서 발행이 되나요?</span><span class="en-only" lang="en">Do you issue a tax invoice?</span></summary>
+          <p><span class="ko-only">네. 주식회사 클립케이 명의로 세금계산서를 발행합니다. 결제 일정은 계약 시 안내드립니다.</span><span class="en-only" lang="en">Yes. We issue tax invoices under CLIPK Co., Ltd. Payment terms are confirmed with the contract.</span></p>
+        </details>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h2><span class="ko-only">무료 샘플 · 견적 문의</span><span class="en-only" lang="en">Ask for a free sample or a quote</span></h2>
+        <p class="lede" style="font-size:var(--step-0); margin-bottom:1rem;"><span class="ko-only">폼을 채우고 버튼을 누르면 메일 앱이 열리고, 보내실 내용이 미리 채워집니다. 메일로 바로 보내셔도 됩니다.</span><span class="en-only" lang="en">Fill in the form and press the button — your mail app opens with the message ready to send. You can also email us directly.</span></p>
+        <div class="mail-row">
+          <a href="mailto:boohpd@gmail.com">boohpd@gmail.com</a>
+          <button type="button" class="copy-btn" data-copy="boohpd@gmail.com"><span class="ko-only">주소 복사</span><span class="en-only" lang="en">Copy address</span></button>
+        </div>
+        <p class="small"><span class="ko-only">보통 영업일 기준 하루 안에 답장드립니다.</span><span class="en-only" lang="en">We usually reply within one business day.</span></p>
+      </div>
+      <form id="inquiry" action="mailto:boohpd@gmail.com" method="post" enctype="text/plain" novalidate>
+        <div class="row2">
+          <div class="field">
+            <label for="f-company"><span class="ko-only">회사·브랜드명 *</span><span class="en-only" lang="en">Company or brand *</span></label>
+            <input id="f-company" name="company" type="text" autocomplete="organization" required data-ph-ko="브랜드 이름" data-ph-en="Brand name">
+          </div>
+          <div class="field">
+            <label for="f-name"><span class="ko-only">담당자명 *</span><span class="en-only" lang="en">Your name *</span></label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required data-ph-ko="이름" data-ph-en="Name">
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field">
+            <label for="f-email"><span class="ko-only">이메일 *</span><span class="en-only" lang="en">Email *</span></label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required data-ph-ko="you@brand.com" data-ph-en="you@brand.com">
+          </div>
+          <div class="field">
+            <label for="f-phone"><span class="ko-only">연락처 (선택)</span><span class="en-only" lang="en">Phone (optional)</span></label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" data-ph-ko="010-0000-0000" data-ph-en="010-0000-0000">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-product"><span class="ko-only">제품·서비스</span><span class="en-only" lang="en">Product or service</span></label>
+          <input id="f-product" name="product" type="text" data-ph-ko="예: 수분 세럼 50ml" data-ph-en="e.g. Hydrating serum 50 ml">
+        </div>
+        <div class="field">
+          <label for="f-plan"><span class="ko-only">희망 패키지</span><span class="en-only" lang="en">Package</span></label>
+          <select id="f-plan" name="plan">
+            <option value="none" data-ko="아직 모름 — 상담 후 결정" data-en="Not sure yet">아직 모름 — 상담 후 결정</option>
+            <option value="starter" data-ko="스타터 (5편 / 59만 원)" data-en="Starter (5 videos / ₩590,000)">스타터 (5편 / 59만 원)</option>
+            <option value="standard" data-ko="스탠다드 (10편 / 109만 원)" data-en="Standard (10 videos / ₩1,090,000)">스탠다드 (10편 / 109만 원)</option>
+            <option value="scale" data-ko="스케일 (25편 / 249만 원)" data-en="Scale (25 videos / ₩2,490,000)">스케일 (25편 / 249만 원)</option>
+            <option value="sample" data-ko="무료 샘플만 먼저" data-en="Free sample first">무료 샘플만 먼저</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="f-message"><span class="ko-only">문의 내용 *</span><span class="en-only" lang="en">Message *</span></label>
+          <textarea id="f-message" name="message" required data-ph-ko="어떤 영상이 필요한지 적어주세요. 타깃 고객, 사용할 채널(틱톡·릴스·쇼츠 등), 원하는 언어를 함께 적어주시면 좋습니다." data-ph-en="Tell us what you need — target audience, channels (TikTok, Reels, Shorts) and language."></textarea>
+        </div>
+        <label class="check" for="f-agree">
+          <input id="f-agree" name="agree" type="checkbox" required>
+          <span><span class="ko-only">개인정보 수집·이용에 동의합니다. 문의 응대 목적, 문의 후 1년 보관.</span><span class="en-only" lang="en">I agree to the collection and use of my details for this enquiry — kept for one year.</span> <a href="#privacy"><span class="ko-only">개인정보처리방침</span><span class="en-only" lang="en">Privacy policy</span></a></span>
+        </label>
+        <p class="form-error" id="form-error" role="alert" hidden></p>
+        <button type="submit" class="btn primary"><span class="ko-only">문의 메일 보내기</span><span class="en-only" lang="en">Open email with this enquiry</span></button>
+        <div class="done" id="form-done" hidden>
+          <p><span class="ko-only">메일 앱이 열렸는지 확인해 주세요. 열리지 않으면 아래 내용을 복사해서 </span><span class="en-only" lang="en">Check whether your mail app opened. If it did not, copy the text below and send it to </span><strong>boohpd@gmail.com</strong><span class="ko-only">으로 보내주세요.</span><span class="en-only" lang="en">.</span></p>
+          <textarea id="mail-text" readonly aria-label="문의 메일 내용"></textarea>
+          <button type="button" class="copy-btn" id="copy-message"><span class="ko-only">내용 복사</span><span class="en-only" lang="en">Copy message</span></button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <h2><span class="ko-only">클립케이 소개</span><span class="en-only" lang="en">About CLIPK</span></h2>
+        <p><span class="ko-only">주식회사 클립케이는 영화와 드라마를 제작하는 서울 구로의 제작사입니다. 클립케이 UGC는 클립케이의 AI UGC 광고 사업부로, 기획·대본·제작·편집을 한 팀에서 처리합니다.</span><span class="en-only" lang="en">CLIPK Co., Ltd. is a film and drama production company based in Guro, Seoul. CLIPK UGC is CLIPK’s AI UGC advertising arm — planning, script, production and editing handled by one team.</span></p>
+        <p><span class="ko-only">한 편만이 아니라 매달 꾸준히 만들 때 필요한 콘셉트 관리와 대본 작업도 함께 맡습니다.</span><span class="en-only" lang="en">When you need ads every month, not just once, we also run the concept planning and script work that keeps them coming.</span></p>
+      </div>
+      <dl class="facts">
+        <div><dt><span class="ko-only">상호</span><span class="en-only" lang="en">Company</span></dt><dd><span class="ko-only">주식회사 클립케이</span><span class="en-only" lang="en">CLIPK Co., Ltd.</span></dd></div>
+        <div><dt><span class="ko-only">사업</span><span class="en-only" lang="en">Business</span></dt><dd><span class="ko-only">영화·드라마 제작, AI UGC 광고</span><span class="en-only" lang="en">Film and drama production, AI UGC ads</span></dd></div>
+        <div><dt><span class="ko-only">소재지</span><span class="en-only" lang="en">Address</span></dt><dd><span class="ko-only">서울 구로구 디지털로34길 55, 코오롱싸이언스밸리2차</span><span class="en-only" lang="en">55 Digital-ro 34-gil, Guro-gu, Seoul, Korea</span></dd></div>
+        <div><dt><span class="ko-only">사업자등록번호</span><span class="en-only" lang="en">Business reg. no.</span></dt><dd>709-88-02248</dd></div>
+        <div><dt><span class="ko-only">이메일</span><span class="en-only" lang="en">Email</span></dt><dd><a href="mailto:boohpd@gmail.com">boohpd@gmail.com</a></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="privacy" id="privacy">
+    <div class="wrap">
+      <div class="privacy-inner">
+      <h2><span class="ko-only">개인정보처리방침</span><span class="en-only" lang="en">Privacy policy</span></h2>
+      <p class="priv-updated"><span class="ko-only">시행일: 2026년 12월 23일</span><span class="en-only" lang="en">Effective 23 December 2026</span></p>
+        <div>
+          <h3><span class="ko-only">수집 항목</span><span class="en-only" lang="en">What we collect</span></h3>
+          <p><span class="ko-only">문의 폼이나 이메일로 보내주신 회사·브랜드명, 담당자명, 이메일 주소, 연락처(선택), 문의 내용.</span><span class="en-only" lang="en">Company or brand name, contact name, email address, phone number (optional) and the content of your enquiry, sent through the form or by email.</span></p>
+        </div>
+        <div>
+          <h3><span class="ko-only">이용 목적</span><span class="en-only" lang="en">How we use it</span></h3>
+          <p><span class="ko-only">문의 응대, 견적 안내, 샘플 제작, 계약 진행. 그 밖의 목적으로는 사용하지 않습니다.</span><span class="en-only" lang="en">To answer your enquiry, send a quote, make samples and carry out a contract. We do not use it for anything else.</span></p>
+        </div>
+        <div>
+          <h3><span class="ko-only">보유 기간</span><span class="en-only" lang="en">Retention</span></h3>
+          <p><span class="ko-only">문의 처리 후 1년간 보관하고 그 뒤 지체 없이 파기합니다. 법령에 따라 보존해야 하는 경우에는 정해진 기간만 보관합니다.</span><span class="en-only" lang="en">Kept for one year after the enquiry is handled, then deleted without delay. Where the law requires longer storage, we keep it only for that period.</span></p>
+        </div>
+        <div>
+          <h3><span class="ko-only">제3자 제공</span><span class="en-only" lang="en">Sharing</span></h3>
+          <p><span class="ko-only">제공하지 않습니다. 법령에 따라 필요한 경우(예: 세금계산서 발행)를 제외합니다.</span><span class="en-only" lang="en">We do not share your details with third parties, except where the law requires it (for example, tax invoicing).</span></p>
+        </div>
+        <div>
+          <h3><span class="ko-only">열람·삭제 요청</span><span class="en-only" lang="en">Access and deletion</span></h3>
+          <p><span class="ko-only">개인정보의 열람, 수정, 삭제를 원하시면 boohpd@gmail.com으로 연락해 주세요.</span><span class="en-only" lang="en">To view, correct or delete your details, email boohpd@gmail.com.</span></p>
+        </div>
+        <div>
+          <h3><span class="ko-only">추적 도구</span><span class="en-only" lang="en">Tracking</span></h3>
+          <p><span class="ko-only">이 페이지는 방문자 추적 도구나 쿠키를 사용하지 않습니다.</span><span class="en-only" lang="en">This page uses no visitor tracking tools and no cookies.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <a class="brand" href="#top" data-aria-ko="클립케이 UGC 홈" data-aria-en="CLIPK UGC home"><span class="dot" aria-hidden="true"></span><span>CLIPK UGC</span></a>
+      <div class="footer-links">
+        <a href="#samples"><span class="ko-only">샘플</span><span class="en-only" lang="en">Samples</span></a>
+        <a href="#packages"><span class="ko-only">패키지</span><span class="en-only" lang="en">Packages</span></a>
+        <a href="#contact"><span class="ko-only">문의</span><span class="en-only" lang="en">Contact</span></a>
+        <a href="#privacy"><span class="ko-only">개인정보처리방침</span><span class="en-only" lang="en">Privacy policy</span></a>
+      </div>
+    </div>
+    <p><span class="ko-only">클립케이 UGC — 주식회사 클립케이의 AI UGC 광고 사업부</span><span class="en-only" lang="en">CLIPK UGC — the AI UGC advertising arm of CLIPK Co., Ltd.</span></p>
+    <p><span class="ko-only">주식회사 클립케이 · 사업자등록번호 709-88-02248 · 서울 구로구 디지털로34길 55, 코오롱싸이언스밸리2차 · </span><span class="en-only" lang="en">CLIPK Co., Ltd. · Business reg. no. 709-88-02248 · 55 Digital-ro 34-gil, Guro-gu, Seoul, Korea · </span><a href="mailto:boohpd@gmail.com">boohpd@gmail.com</a></p>
+    <p>© 2026 CLIPK Co., Ltd.</p>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"주식회사 클립케이","alternateName":"CLIPK","url":"https://boohpd.github.io/clipkugc/","email":"boohpd@gmail.com","address":{"@type":"PostalAddress","streetAddress":"디지털로34길 55, 코오롱싸이언스밸리2차","addressLocality":"구로구, 서울","addressCountry":"KR"},"department":{"@type":"Organization","name":"클립케이 UGC","description":"AI UGC 광고"}}
+</script>
+
+<script>
+(function () {
+  var body = document.body, root = document.documentElement;
+  var KEY = 'clipk-ugc-lang';
+  var EMAIL = 'boohpd@gmail.com';
+
+  function currentLang() { return body.getAttribute('data-lang') === 'en' ? 'en' : 'ko'; }
+
+  function applyTexts(lang) {
+    document.querySelectorAll('[data-ph-ko]').forEach(function (el) {
+      el.setAttribute('placeholder', lang === 'en' ? el.dataset.phEn : el.dataset.phKo);
+    });
+    document.querySelectorAll('[data-aria-ko]').forEach(function (el) {
+      el.setAttribute('aria-label', lang === 'en' ? el.dataset.ariaEn : el.dataset.ariaKo);
+    });
+    document.querySelectorAll('option[data-ko]').forEach(function (el) {
+      el.textContent = lang === 'en' ? el.dataset.en : el.dataset.ko;
+    });
+  }
+
+  function setLang(lang, save) {
+    body.setAttribute('data-lang', lang);
+    root.setAttribute('lang', lang === 'en' ? 'en' : 'ko');
+    document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+      btn.setAttribute('aria-pressed', btn.dataset.setLang === lang ? 'true' : 'false');
+    });
+    applyTexts(lang);
+    if (save) { try { localStorage.setItem(KEY, lang); } catch (e) {} }
+  }
+
+  var qp = new URLSearchParams(location.search).get('lang');
+  var stored = null;
+  try { stored = localStorage.getItem(KEY); } catch (e) {}
+  setLang(qp === 'en' || qp === 'ko' ? qp : (stored === 'en' ? 'en' : 'ko'), false);
+
+  document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+    btn.addEventListener('click', function () { setLang(btn.dataset.setLang, true); });
+  });
+
+  // hero video: honour reduced motion
+  var heroVideo = document.querySelector('.phone video');
+  if (heroVideo && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    heroVideo.pause();
+    heroVideo.removeAttribute('autoplay');
+  }
+
+  // package buttons pre-select the form's package
+  var planSelect = document.getElementById('f-plan');
+  document.querySelectorAll('a[data-plan]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      if (planSelect) { planSelect.value = a.dataset.plan; }
+    });
+  });
+
+  // copy helpers
+  function copyText(text, btn) {
+    var done = function () {
+      var old = btn.textContent;
+      btn.textContent = currentLang() === 'en' ? 'Copied' : '복사됨';
+      setTimeout(function () { btn.textContent = old; }, 1600);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function () { fallback(); });
+    } else { fallback(); }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) {}
+      document.body.removeChild(ta);
+    }
+  }
+  document.querySelectorAll('[data-copy]').forEach(function (btn) {
+    btn.addEventListener('click', function () { copyText(btn.dataset.copy, btn); });
+  });
+
+  // inquiry form -> mailto
+  var form = document.getElementById('inquiry');
+  var errEl = document.getElementById('form-error');
+  var doneEl = document.getElementById('form-done');
+  var outEl = document.getElementById('mail-text');
+  var copyMsgBtn = document.getElementById('copy-message');
+  var L = {
+    ko: {
+      labels: { company: '회사·브랜드명', name: '담당자명', email: '이메일', phone: '연락처', product: '제품·서비스', plan: '희망 패키지', message: '문의 내용', agree: '개인정보 수집 동의' },
+      required: '필수 항목을 확인해 주세요: ',
+      badEmail: '이메일 주소 형식을 확인해 주세요.',
+      subject: '[UGC 광고 문의] ',
+      subjectEnd: ' — 클립케이 UGC 홈페이지',
+      grev: '문의하실 때 아래 내용을 확인해 주세요.'
+    },
+    en: {
+      labels: { company: 'Company or brand', name: 'Your name', email: 'Email', phone: 'Phone', product: 'Product or service', plan: 'Package', message: 'Message', agree: 'Privacy consent' },
+      required: 'Please check these fields: ',
+      badEmail: 'Please check the email address format.',
+      subject: '[UGC ad inquiry] ',
+      subjectEnd: ' — CLIPK UGC website',
+      grev: 'Please check the details below when sending your enquiry.'
+    }
+  };
+
+  function validate() {
+    var t = L[currentLang()];
+    var fields = {
+      company: form.elements.company,
+      name: form.elements.name,
+      email: form.elements.email,
+      message: form.elements.message,
+      agree: form.elements.agree
+    };
+    var missing = [];
+    Object.keys(fields).forEach(function (k) {
+      var el = fields[k];
+      var ok = el.type === 'checkbox' ? el.checked : el.value.trim().length > 0;
+      el.setAttribute('aria-invalid', ok ? 'false' : 'true');
+      if (!ok) missing.push(k);
+    });
+    var emailEl = form.elements.email;
+    var emailBad = emailEl.value.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailEl.value.trim());
+    if (emailBad) {
+      emailEl.setAttribute('aria-invalid', 'true');
+      if (missing.indexOf('email') === -1) missing.push('email');
+    }
+    if (missing.length) {
+      var names = missing.map(function (k) { return t.labels[k]; }).join(', ');
+      errEl.textContent = (emailBad && missing.length === 1 ? t.badEmail : t.required + names);
+      errEl.hidden = false;
+      doneEl.hidden = true;
+      var first = fields[missing[0]];
+      if (first && first.focus) first.focus();
+      return false;
+    }
+    errEl.hidden = true;
+    errEl.textContent = '';
+    return true;
+  }
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    if (!validate()) return;
+    var t = L[currentLang()];
+    var e = form.elements;
+    var planOpt = e.plan.options[e.plan.selectedIndex];
+    var planText = planOpt.textContent;
+    var company = e.company.value.trim();
+    var lines = [
+      (currentLang() === 'en' ? 'Company / brand: ' : '회사·브랜드명: ') + company,
+      (currentLang() === 'en' ? 'Name: ' : '담당자명: ') + e.name.value.trim(),
+      (currentLang() === 'en' ? 'Email: ' : '이메일: ') + e.email.value.trim(),
+      (currentLang() === 'en' ? 'Phone: ' : '연락처: ') + (e.phone.value.trim() || '-'),
+      (currentLang() === 'en' ? 'Product / service: ' : '제품·서비스: ') + (e.product.value.trim() || '-'),
+      (currentLang() === 'en' ? 'Package: ' : '희망 패키지: ') + planText,
+      '',
+      (currentLang() === 'en' ? 'Message:' : '문의 내용:'),
+      e.message.value.trim()
+    ];
+    var subject = t.subject + company + t.subjectEnd;
+    var bodyText = lines.join('\n');
+    outEl.value = 'To: ' + EMAIL + '\nSubject: ' + subject + '\n\n' + bodyText;
+    outEl.setAttribute('aria-label', currentLang() === 'en' ? 'Enquiry email text' : '문의 메일 내용');
+    doneEl.hidden = false;
+    window.location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(bodyText);
+  });
+
+  copyMsgBtn.addEventListener('click', function () { copyText(outEl.value, copyMsgBtn); });
+})();
+</script>
+</body>
+</html>
