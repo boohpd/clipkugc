@@ -145,6 +145,11 @@ h2 { font-family: var(--display); font-weight: 700; font-size: var(--step-2); li
 .sample p { margin: 0; color: var(--muted); font-size: 0.92rem; }
 .note { margin: clamp(1.5rem, 2vw, 2rem) 0 0; color: var(--muted); font-size: 0.88rem; max-width: 70ch; }
 @media (max-width: 800px) { .sample-grid { grid-template-columns: 1fr; max-width: 320px; } }
+.ind-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin: 0; padding: 0; list-style: none; }
+.ind-grid li { display: flex; align-items: center; gap: 0.55rem; border: 1px solid var(--line); border-radius: 10px; padding: 0.85rem 1rem; background: var(--ground); font-weight: 600; font-size: 0.95rem; }
+.ind-grid li::before { content: ""; width: 0.42rem; height: 0.42rem; border-radius: 50%; background: var(--accent); flex: none; }
+@media (max-width: 700px) { .ind-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 420px) { .ind-grid { grid-template-columns: 1fr; } }
 
 /* packages */
 .tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1rem, 2vw, 1.5rem); align-items: stretch; }
@@ -243,6 +248,7 @@ dl.facts dd { margin: 0; font-size: 0.95rem; }
     <a class="brand" href="#top" data-aria-ko="클립케이 UGC 홈" data-aria-en="CLIPK UGC home"><span class="dot" aria-hidden="true"></span><span>CLIPK UGC</span></a>
     <nav class="nav" data-aria-ko="주 메뉴" data-aria-en="Main menu">
       <a href="#samples"><span class="ko-only">샘플</span><span class="en-only" lang="en">Samples</span></a>
+      <a href="#industries"><span class="ko-only">분야</span><span class="en-only" lang="en">Industries</span></a>
       <a href="#packages"><span class="ko-only">패키지</span><span class="en-only" lang="en">Packages</span></a>
       <a href="#process"><span class="ko-only">진행 과정</span><span class="en-only" lang="en">Process</span></a>
       <a href="#faq"><span class="ko-only">자주 묻는 질문</span><span class="en-only" lang="en">FAQ</span></a>
@@ -318,6 +324,26 @@ dl.facts dd { margin: 0; font-size: 0.95rem; }
       </div>
       <p class="note"><span class="ko-only">샘플 3편은 모두 AI로 생성한 예시이며 실제 모델이나 실제 제품이 아닙니다. 영상 길이와 구성은 브랜드에 맞게 바꿉니다.</span><span class="en-only" lang="en">All three samples are AI-generated examples — not real models or real products. Length and structure are adapted to your brand.</span></p>
       <p class="note"><span class="ko-only">영상이 바로 재생되지 않으면 파일을 직접 열어 보세요: </span><span class="en-only" lang="en">If a video does not start, open the file directly: </span><a href="assets/beauty.mp4" target="_blank" rel="noopener">뷰티 · Beauty</a> · <a href="assets/food.mp4" target="_blank" rel="noopener">식품 · Food</a> · <a href="assets/fashion.mp4" target="_blank" rel="noopener">패션 · Fashion</a></p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="industries">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2><span class="ko-only">다루는 분야</span><span class="en-only" lang="en">Industries we cover</span></h2>
+        <p><span class="ko-only">위 샘플 3편은 뷰티·식품·패션입니다. 같은 9:16 방식으로 아래 분야의 제품·서비스 영상도 만듭니다. 업종에 맞는 샘플은 요청 시 보내드립니다.</span><span class="en-only" lang="en">The three samples above cover beauty, food and fashion. We make the same 9:16 format for products and services in the industries below. Ask and we will send a sample that fits your category.</span></p>
+      </div>
+      <ul class="ind-grid">
+        <li><span class="ko-only">뷰티 · 스킨케어</span><span class="en-only" lang="en">Beauty · skincare</span></li>
+        <li><span class="ko-only">색조 · 헤어·네일</span><span class="en-only" lang="en">Makeup · hair & nails</span></li>
+        <li><span class="ko-only">패션 · 아웃도어</span><span class="en-only" lang="en">Fashion · outdoor</span></li>
+        <li><span class="ko-only">식품 · 분식·간편식</span><span class="en-only" lang="en">Food · snacks & ready meals</span></li>
+        <li><span class="ko-only">차 · 음료</span><span class="en-only" lang="en">Tea & drinks</span></li>
+        <li><span class="ko-only">홈 · 리빙 · 주방</span><span class="en-only" lang="en">Home · living · kitchen</span></li>
+        <li><span class="ko-only">소형가전 · 뷰티 디바이스</span><span class="en-only" lang="en">Small appliances · beauty devices</span></li>
+        <li><span class="ko-only">굿즈 · 캐릭터</span><span class="en-only" lang="en">Goods & characters</span></li>
+        <li><span class="ko-only">병원 · 클리닉</span><span class="en-only" lang="en">Clinics</span></li>
+      </ul>
     </div>
   </section>
 
