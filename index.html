@@ -671,10 +671,7 @@ dl.facts dd { margin: 0; font-size: 0.95rem; }
   var sampleVideos = Array.prototype.slice.call(document.querySelectorAll('.sample video'));
   if (sampleVideos.length) {
     var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    sampleVideos.forEach(function (v) {
-      v.muted = true;
-      v.addEventListener('click', function () { if (v.paused) { v.play(); } else { v.pause(); } });
-    });
+    sampleVideos.forEach(function (v) { v.muted = true; });
     if ('IntersectionObserver' in window) {
       var sIO = new IntersectionObserver(function (entries) {
         entries.forEach(function (en) {
